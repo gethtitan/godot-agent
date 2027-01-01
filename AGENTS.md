@@ -14,7 +14,7 @@ Read @STATE.md and @PITFALLS.md if they exist.
 
 ### Issue tracker
 
-Issues and PRDs live as GitHub issues in `aigengame/godot-agent` (via the `gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues and PRDs live as GitHub issues in `gethtitan/godot-agent` (via the `gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
